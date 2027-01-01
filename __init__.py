@@ -23,9 +23,10 @@ class AwesomeMusicWorld(World):
 
     options_dataclass = AwesomeMusicOptions
 
-    prog_items = {}
     enabled_albums = []
     starting_album = None
+    prog_items = {}
+    sphere_1_albums = []
 
     def generate_early(self):
         if self.options.local_bounties.value == 0:
@@ -49,12 +50,12 @@ class AwesomeMusicWorld(World):
         self.enabled_albums.sort(key=ordered_albums.index)
 
         # Do Rules First Dickhead
-        self.prog_items, sphere_1_albums = fake_set_rules(self.multiworld, self, self.options, self.player)
+        self.prog_items, self.sphere_1_albums = fake_set_rules(self.multiworld, self, self.options, self.player)
         
         # Create Albums
         
         if not hasattr(self.multiworld, "generation_is_fake"):
-            self.starting_album = self.multiworld.random.choice(sphere_1_albums)
+            self.starting_album = self.multiworld.random.choice(self.sphere_1_albums)
             self.push_precollected(self.create_item(self.starting_album, ItemClassification.progression))
             logger.info(f"Starting Album for Player {self.player_name}: {self.starting_album}")
         item_pool += [self.create_item(item, ItemClassification.progression) for item in self.enabled_albums if item != self.starting_album]
@@ -91,7 +92,7 @@ class AwesomeMusicWorld(World):
     def fill_slot_data(self):
         slot_data: Dict[str, object] = {
             "starting_album": self.starting_album,
-            "enabled_groups": {group: f"{i} {group}" for group, i in file_to_index.items()}, # if group in self.options.enabled_groups.value
+            "enabled_groups": {group: f"{i} {group}" for group, i in file_to_index.items() if group in self.options.enabled_groups.value or i.startswith('00')},
             "enabled_albums": self.enabled_albums,
             "misc_prog": self.prog_items,
             "goal_requirement": required_bounties(self.options, self),
