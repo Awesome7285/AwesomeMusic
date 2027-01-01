@@ -1,0 +1,23 @@
+{
+    "locations": [
+        {"requires": "", "name": "Refunct: Lucid Dreams", "region": "Refunct", "url": "https://lambda.vgmtreasurechest.com/soundtracks/refunct-linux-macos-ps4-switch-windows-xbox-one-gamerip-2015/revpmryp/01%20Lucid%20Dreams.mp3"},
+        {"requires": "", "name": "Refunct: Butterflies In Both Our Stomachs", "region": "Refunct", "url": "https://lambda.vgmtreasurechest.com/soundtracks/refunct-linux-macos-ps4-switch-windows-xbox-one-gamerip-2015/feicnjfy/02%20Butterflies%20In%20Both%20Our%20Stomachs.mp3"},
+        {"requires": "", "name": "Refunct: Heal", "region": "Refunct", "url": "https://lambda.vgmtreasurechest.com/soundtracks/refunct-linux-macos-ps4-switch-windows-xbox-one-gamerip-2015/eyhpdyfg/03%20Heal.mp3"},
+        {"requires": "", "name": "Refunct: Answered Prayers", "region": "Refunct", "url": "https://lambda.vgmtreasurechest.com/soundtracks/refunct-linux-macos-ps4-switch-windows-xbox-one-gamerip-2015/octkwefn/04%20Answered%20Prayers.mp3"},
+        {"requires": "", "name": "Refunct: Baen", "region": "Refunct", "url": "https://lambda.vgmtreasurechest.com/soundtracks/refunct-linux-macos-ps4-switch-windows-xbox-one-gamerip-2015/aoudkoqm/05%20Baen.mp3"},
+        {"requires": "", "name": "Refunct: Cataract", "region": "Refunct", "url": "https://lambda.vgmtreasurechest.com/soundtracks/refunct-linux-macos-ps4-switch-windows-xbox-one-gamerip-2015/lsjqagec/06%20Cataract.mp3"},
+        {"requires": "", "name": "Refunct: Promise", "region": "Refunct", "url": "https://lambda.vgmtreasurechest.com/soundtracks/refunct-linux-macos-ps4-switch-windows-xbox-one-gamerip-2015/zqhlkrcn/07%20Promise.mp3"},
+        {"requires": "", "name": "Refunct: Shatter", "region": "Refunct", "url": "https://lambda.vgmtreasurechest.com/soundtracks/refunct-linux-macos-ps4-switch-windows-xbox-one-gamerip-2015/grqffhwn/08%20Shatter.mp3"},
+        {"requires": "", "name": "Refunct: Garden Of Memories", "region": "Refunct", "url": "https://lambda.vgmtreasurechest.com/soundtracks/refunct-linux-macos-ps4-switch-windows-xbox-one-gamerip-2015/xborowqo/09%20Garden%20Of%20Memories.mp3"},
+        {"requires": "", "name": "Refunct: Baen Solace Repose Mix", "region": "Refunct", "url": "https://lambda.vgmtreasurechest.com/soundtracks/refunct-linux-macos-ps4-switch-windows-xbox-one-gamerip-2015/vnefpgpe/10%20Baen%20Solace%20Repose%20Mix.mp3"},
+        {"requires": "", "name": "Refunct: Parallels", "region": "Refunct", "url": "https://lambda.vgmtreasurechest.com/soundtracks/refunct-linux-macos-ps4-switch-windows-xbox-one-gamerip-2015/apzbilih/11%20Parallels.mp3"},
+        {"requires": "", "name": "Refunct: Snow Warmth", "region": "Refunct", "url": "https://lambda.vgmtreasurechest.com/soundtracks/refunct-linux-macos-ps4-switch-windows-xbox-one-gamerip-2015/kgahkcij/12%20Snow%20Warmth.mp3"}
+    ],
+    "items": {
+        "Album": {
+            "Refunct": {
+                "url": "https://lambda.vgmtreasurechest.com/soundtracks/refunct-linux-macos-ps4-switch-windows-xbox-one-gamerip-2015/thumbs/cover.jpg"
+            }
+        }
+    }
+}
