@@ -19,6 +19,7 @@ location_name_to_req = {}
 regions_to_songs = {}
 file_to_regions = {}
 location_name_groups = {}
+albums_with_no_audio = set()
 
 item_id_offset = 0
 album_id_offset = 1
@@ -55,6 +56,8 @@ for file in json_files:
                 item_name_to_id[item] = album_id_offset
                 item_to_category[item] = "Album"
                 item_name_groups["Album"].append(item)
+                if item_list[item].get("embedable", True) == False:
+                    albums_with_no_audio.add(item)
                 album_id_offset += 1
             else:
                 item_name_to_id[item] = item_id_offset+(10000)

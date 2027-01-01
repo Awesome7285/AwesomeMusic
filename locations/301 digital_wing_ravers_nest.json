@@ -129,7 +129,39 @@
         {"requires": "|Reimu Hakurei|", "name": "RAVER'S NEST 13 TOHO RAVE PARTY: FANCY QUEEN", "region": "RAVER'S NEST 13 TOHO RAVE PARTY", "url": "https://lambda.vgmtreasurechest.com/soundtracks/ravers-nest-13-toho-rave-party-2023/cojgcrev/08.%20FANCY%20QUEEN.mp3"},
         {"requires": "|Chiyari Tenkajin|", "name": "RAVER'S NEST 13 TOHO RAVE PARTY: Lady Lazy", "region": "RAVER'S NEST 13 TOHO RAVE PARTY", "url": "https://lambda.vgmtreasurechest.com/soundtracks/ravers-nest-13-toho-rave-party-2023/nfoboswg/09.%20Lady%20Lazy.mp3"},
         {"requires": "", "name": "RAVER'S NEST 13 TOHO RAVE PARTY: Asterist (THE ARCADE TRACK)", "region": "RAVER'S NEST 13 TOHO RAVE PARTY", "url": "https://lambda.vgmtreasurechest.com/soundtracks/ravers-nest-13-toho-rave-party-2023/qjypgjck/10.%20Asterist%20%28THE%20ARCADE%20TRACK%29.mp3"},
-        {"requires": "", "name": "RAVER'S NEST 13 TOHO RAVE PARTY: PARAMETERS (THE ARCADE TRACK)", "region": "RAVER'S NEST 13 TOHO RAVE PARTY", "url": "https://lambda.vgmtreasurechest.com/soundtracks/ravers-nest-13-toho-rave-party-2023/topecbxk/11.%20PARAMETERS%20%28THE%20ARCADE%20TRACK%29.mp3"}
+        {"requires": "", "name": "RAVER'S NEST 13 TOHO RAVE PARTY: PARAMETERS (THE ARCADE TRACK)", "region": "RAVER'S NEST 13 TOHO RAVE PARTY", "url": "https://lambda.vgmtreasurechest.com/soundtracks/ravers-nest-13-toho-rave-party-2023/topecbxk/11.%20PARAMETERS%20%28THE%20ARCADE%20TRACK%29.mp3"},
+        {"requires": "", "name": "RAVER'S NEST 14 TOHO RAVE PARTY: THE FUTURE RAVER’S NEST XIII", "region": "RAVER'S NEST 14 TOHO RAVE PARTY", "url": null},
+        {"requires": "|Chimata Tenkyuu|", "name": "RAVER'S NEST 14 TOHO RAVE PARTY: BLACKBOXXX", "region": "RAVER'S NEST 14 TOHO RAVE PARTY", "url": null},
+        {"requires": "|Sanae Kochiya|", "name": "RAVER'S NEST 14 TOHO RAVE PARTY: Faith of eternity", "region": "RAVER'S NEST 14 TOHO RAVE PARTY", "url": null},
+        {"requires": "", "name": "RAVER'S NEST 14 TOHO RAVE PARTY: Apex Predator", "region": "RAVER'S NEST 14 TOHO RAVE PARTY", "url": null},
+        {"requires": "|Mononobe no Futo|", "name": "RAVER'S NEST 14 TOHO RAVE PARTY: GO FOR BROKE", "region": "RAVER'S NEST 14 TOHO RAVE PARTY", "url": null},
+        {"requires": "", "name": "RAVER'S NEST 14 TOHO RAVE PARTY: In crisis", "region": "RAVER'S NEST 14 TOHO RAVE PARTY", "url": null},
+        {"requires": "|Byakuren Hijiri|", "name": "RAVER'S NEST 14 TOHO RAVE PARTY: Light of Hope", "region": "RAVER'S NEST 14 TOHO RAVE PARTY", "url": null},
+        {"requires": "|Shou Toramaru|", "name": "RAVER'S NEST 14 TOHO RAVE PARTY: TORAGARA", "region": "RAVER'S NEST 14 TOHO RAVE PARTY", "url": null},
+        {"requires": "|Nitori Kawashiro|", "name": "RAVER'S NEST 14 TOHO RAVE PARTY: Higher XXX", "region": "RAVER'S NEST 14 TOHO RAVE PARTY", "url": null},
+        {"requires": "", "name": "RAVER'S NEST 14 TOHO RAVE PARTY: PARAMETERS (NEW Ver.) (THE ARCADE TRACK)", "region": "RAVER'S NEST 14 TOHO RAVE PARTY", "url": null},
+        {"requires": "", "name": "RAVER'S NEST 15 TOHO RAVE PARTY: THE FUTURE RAVER’S NEST XV", "region": "RAVER'S NEST 15 TOHO RAVE PARTY", "url": null},
+        {"requires": "|Patchouli Knowledge|", "name": "RAVER'S NEST 15 TOHO RAVE PARTY: We Are the Spark", "region": "RAVER'S NEST 15 TOHO RAVE PARTY", "url": null},
+        {"requires": "|Yukari Yakumo|", "name": "RAVER'S NEST 15 TOHO RAVE PARTY: Stray Night", "region": "RAVER'S NEST 15 TOHO RAVE PARTY", "url": null},
+        {"requires": "|Yamame Kurodani|", "name": "RAVER'S NEST 15 TOHO RAVE PARTY: MIASMA GENERATION", "region": "RAVER'S NEST 15 TOHO RAVE PARTY", "url": null},
+        {"requires": "", "name": "RAVER'S NEST 15 TOHO RAVE PARTY: Erwin Is Dead", "region": "RAVER'S NEST 15 TOHO RAVE PARTY", "url": null},
+        {"requires": "|Reimu Hakurei|", "name": "RAVER'S NEST 15 TOHO RAVE PARTY: Rave-Up (So Adorable)", "region": "RAVER'S NEST 15 TOHO RAVE PARTY", "url": null},
+        {"requires": "|Mike Goutokuji|", "name": "RAVER'S NEST 15 TOHO RAVE PARTY: Nightmare Time", "region": "RAVER'S NEST 15 TOHO RAVE PARTY", "url": null},
+        {"requires": "", "name": "RAVER'S NEST 15 TOHO RAVE PARTY: New Starlight (THE ARCADE TRACK)", "region": "RAVER'S NEST 15 TOHO RAVE PARTY", "url": null},
+        {"requires": "", "name": "RAVER'S NEST 16 TOHO RAVE PARTY: THE FUTURE RAVER’S NEST XVI", "region": "RAVER'S NEST 16 TOHO RAVE PARTY", "url": null},
+        {"requires": "|Rumia|", "name": "RAVER'S NEST 16 TOHO RAVE PARTY: Shadow Calling Dark", "region": "RAVER'S NEST 16 TOHO RAVE PARTY", "url": null},
+        {"requires": "|Sagume Kishin|", "name": "RAVER'S NEST 16 TOHO RAVE PARTY: ZEKKA", "region": "RAVER'S NEST 16 TOHO RAVE PARTY", "url": null},
+        {"requires": "", "name": "RAVER'S NEST 16 TOHO RAVE PARTY: COME WITH ME", "region": "RAVER'S NEST 16 TOHO RAVE PARTY", "url": null},
+        {"requires": "|Nitori Kawashiro|", "name": "RAVER'S NEST 16 TOHO RAVE PARTY: TECHNO KAPPA", "region": "RAVER'S NEST 16 TOHO RAVE PARTY", "url": null},
+        {"requires": "|Ariya Iwanaga|", "name": "RAVER'S NEST 16 TOHO RAVE PARTY: Stone echoes call", "region": "RAVER'S NEST 16 TOHO RAVE PARTY", "url": null},
+        {"requires": "|Flandre Scarlet|", "name": "RAVER'S NEST 16 TOHO RAVE PARTY: Stardust Dreams (DiGiTAL WiNG RAVE REMIX)", "region": "RAVER'S NEST 16 TOHO RAVE PARTY", "url": null},
+        {"requires": "", "name": "RAVER'S NEST 17 TOHO RAVE PARTY: THE FUTURE RAVER’S NEST XVII", "region": "RAVER'S NEST 17 TOHO RAVE PARTY", "url": null},
+        {"requires": "|Reisen Udongein Inaba|", "name": "RAVER'S NEST 17 TOHO RAVE PARTY: SAVE BY YOU", "region": "RAVER'S NEST 17 TOHO RAVE PARTY", "url": null},
+        {"requires": "|Yoshika Miyako|", "name": "RAVER'S NEST 17 TOHO RAVE PARTY: STITCHED TO YOU", "region": "RAVER'S NEST 17 TOHO RAVE PARTY", "url": null},
+        {"requires": "|Ariya Iwanaga|", "name": "RAVER'S NEST 17 TOHO RAVE PARTY: Regenerated Goddess", "region": "RAVER'S NEST 17 TOHO RAVE PARTY", "url": null},
+        {"requires": "", "name": "RAVER'S NEST 17 TOHO RAVE PARTY: Flare", "region": "RAVER'S NEST 17 TOHO RAVE PARTY", "url": null},
+        {"requires": "|Kanako Yasaka|", "name": "RAVER'S NEST 17 TOHO RAVE PARTY: Techno of Faith", "region": "RAVER'S NEST 17 TOHO RAVE PARTY", "url": null},
+        {"requires": "", "name": "RAVER'S NEST 17 TOHO RAVE PARTY: Chasing Rain (THE ARCADE TRACK)", "region": "RAVER'S NEST 17 TOHO RAVE PARTY", "url": null}
     ],
     "items": {
         "Album": {
@@ -171,6 +203,22 @@
             },
             "RAVER'S NEST 13 TOHO RAVE PARTY": {
                 "url": "https://lambda.vgmtreasurechest.com/soundtracks/ravers-nest-13-toho-rave-party-2023/thumbs/00%20Front.png"
+            },
+            "RAVER'S NEST 14 TOHO RAVE PARTY": {
+                "url": "https://doujinstyle.com/thumbs/25714.jpg?v=1724574832",
+                "embedable": false
+            },
+            "RAVER'S NEST 15 TOHO RAVE PARTY": {
+                "url": "https://doujinstyle.com/thumbs/28527.jpg?v=1750220620",
+                "embedable": false
+            },
+            "RAVER'S NEST 16 TOHO RAVE PARTY": {
+                "url": "https://doujinstyle.com/thumbs/30167.jpg?v=1768548281",
+                "embedable": false
+            },
+            "RAVER'S NEST 17 TOHO RAVE PARTY": {
+                "url": "https://doujinstyle.com/thumbs/31921.jpg?v=1789444011",
+                "embedable": false
             }
         }
     }

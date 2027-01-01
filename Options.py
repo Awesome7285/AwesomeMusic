@@ -52,6 +52,12 @@ class LocalBounties(Choice):
     option_anywhere = 1
     default = 0
 
+class IncludeNonEmbedableTracks(Toggle):
+    """Allows tracks that do not have a provided audio source to be added as locations.
+    For these tracks you will need to seek out the audio yourself and manually send their locations.
+    It is recommended to not enable this option unless you know what you're doing."""
+    default = False
+
 @dataclass
 class AwesomeMusicOptions(PerGameCommonOptions):
     enabled_groups: EnabledGroups
@@ -61,3 +67,4 @@ class AwesomeMusicOptions(PerGameCommonOptions):
     album_vetos: AlbumVetos
     goal_requirement: GoalRequirement
     local_bounties: LocalBounties
+    include_non_embedable_tracks: IncludeNonEmbedableTracks

@@ -1,6 +1,6 @@
 from BaseClasses import MultiWorld, Region, Location, Item
 from Options import PerGameCommonOptions, OptionError
-from .ParseJSON import location_name_to_id, file_to_regions, regions_to_songs
+from .ParseJSON import location_name_to_id, file_to_regions, regions_to_songs, albums_with_no_audio
 from rule_builder.rules import Has
 import logging
 logger = logging.getLogger()
@@ -22,6 +22,12 @@ def create_regions(world: MultiWorld, options: PerGameCommonOptions, player: int
     enabled_albums = []
     for group in enabled_groups:
         enabled_albums.extend(file_to_regions[group])
+
+    # Remove non Embedables
+    if options.include_non_embedable_tracks.value == False:
+        for album in albums_with_no_audio:
+            if album in enabled_albums:
+                enabled_albums.remove(album)
 
     # Album Vetos (Always Applies)
     for album in options.album_vetos.value:
