@@ -1456,7 +1456,7 @@
         },
         {
             "name": "HSiFS: Crazy Backup Dancers",
-            "requires": "|Satono Nishida| AND |Mai Teireida|",
+            "requires": "|Mai Teireida| AND |Satono Nishida|",
             "region": "Hidden Star in Four Seasons",
             "original_name": "クレイジーバックダンサーズ",
             "url": "https://lambda.vgmtreasurechest.com/soundtracks/touhou-tenkuushou-hidden-star-in-four-seasons/oegrrirj/11.%20Crazy%20Backup%20Dancers.mp3"
@@ -1789,7 +1789,7 @@
             "name": "UDoALG: Spiritual Domination ~ Who done it!",
             "requires": "|Ran Yakumo|",
             "region": "Unfinished Dream of All Living Ghost",
-            "original_name": "妖々跋扈　〜 Who done it!",
+            "original_name": "妖々跋扈　～ Who done it!",
             "url": "https://vgmtreasurechest.com/soundtracks/touhou-19-juuouen-unfinished-dream-of-all-living-ghost.-unofficial-soundtrack-windows-gamerip-2023/xqjysrhk/11.%20Spiritual%20Domination%20~%20Who%20done%20it%21.mp3"
         },
         {
@@ -1817,7 +1817,7 @@
             "name": "UDoALG: Corpse Voyage ~ Be of good cheer!",
             "requires": "|Rin Kaenbyou|",
             "region": "Unfinished Dream of All Living Ghost",
-            "original_name": "死体旅行　〜 Be of good cheer!",
+            "original_name": "死体旅行　～ Be of good cheer!",
             "url": "https://vgmtreasurechest.com/soundtracks/touhou-19-juuouen-unfinished-dream-of-all-living-ghost.-unofficial-soundtrack-windows-gamerip-2023/eltinmxa/15.%20Corpse%20Voyage%20~%20Be%20of%20good%20cheer%21.mp3"
         },
         {
@@ -1838,14 +1838,14 @@
             "name": "UDoALG: Tortoise Dragon ~ Fortune and Misfortune",
             "requires": "|Yachie Kicchou|",
             "region": "Unfinished Dream of All Living Ghost",
-            "original_name": "トータスドラゴン　〜 幸運と不運",
+            "original_name": "トータスドラゴン　～ 幸運と不運",
             "url": "https://vgmtreasurechest.com/soundtracks/touhou-19-juuouen-unfinished-dream-of-all-living-ghost.-unofficial-soundtrack-windows-gamerip-2023/fvjjrjva/18.%20Tortoise%20Dragon%20~%20Fortune%20and%20Misfortune.mp3"
         },
         {
             "name": "UDoALG: Prince Shoutoku's Pegasus ~ Dark Pegasus",
             "requires": "|Saki Kurokoma|",
             "region": "Unfinished Dream of All Living Ghost",
-            "original_name": "聖徳太子のペガサス　〜 Dark Pegasus",
+            "original_name": "聖徳太子のペガサス　～ Dark Pegasus",
             "url": "https://vgmtreasurechest.com/soundtracks/touhou-19-juuouen-unfinished-dream-of-all-living-ghost.-unofficial-soundtrack-windows-gamerip-2023/pafzjvcy/19.%20Prince%20Shoutoku%27s%20Pegasus%20~%20Dark%20Pegasus.mp3"
         },
         {
@@ -1995,7 +1995,7 @@
             "name": "FW: Watatsuki's Spell Card ~ Divine Sea Battle",
             "requires": "|Watatsuki no Toyohime|",
             "region": "Fossilized Wonders",
-            "original_name": "綿月のスペルカード　〜 神海戦",
+            "original_name": "綿月のスペルカード　～ 神海戦",
             "url": "https://jetta.vgmtreasurechest.com/soundtracks/touhou-kinjoukyou-fossilized-wonders-windows-gamerip-2025/uzylsqxlls/11.%20Watatsuki%27s%20Spell%20Card%20~%20Divine%20Sea%20Battle.mp3"
         },
         {
@@ -2012,7 +2012,7 @@
                 "Final Boss Completed"
             ],
             "region": "Fossilized Wonders",
-            "original_name": "最後の一人は慣れてるから　〜 Stone Goddess",
+            "original_name": "最後の一人は慣れてるから　～ Stone Goddess",
             "url": "https://jetta.vgmtreasurechest.com/soundtracks/touhou-kinjoukyou-fossilized-wonders-windows-gamerip-2025/xcnsijmzsv/13.%20Because%20the%20Last%20One%20is%20Used%20to%20it%20~%20Stone%20Goddess.mp3"
         },
         {
@@ -2024,7 +2024,7 @@
         },
         {
             "name": "FW: Hallucination Atop a Bivalve",
-            "requires": "|FW Extra Stage Unlock| AND |Nina Watari|",
+            "requires": "|Nina Watari| AND |FW Extra Stage Unlock|",
             "region": "Fossilized Wonders",
             "original_name": "二枚貝の上のハルシネーション",
             "url": "https://jetta.vgmtreasurechest.com/soundtracks/touhou-kinjoukyou-fossilized-wonders-windows-gamerip-2025/slikfxwjuv/15.%20Hallucination%20Atop%20a%20Bivalve.mp3"

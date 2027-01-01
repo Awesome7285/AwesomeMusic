@@ -191,7 +191,7 @@
         },
         {
             "name": "OSP: Great Fairy Wars ~ Fairy Wars",
-            "requires": "|Sunny Milk| AND |Star Sapphire| AND |Luna Child|",
+            "requires": "|Sunny Milk| AND |Luna Child| AND |Star Sapphire|",
             "region": "Oriental Sacred Place CD2",
             "original_name": "妖精大戦争　～ Fairy Wars",
             "url": "https://nu.vgmtreasurechest.com/soundtracks/touhou-sangetsusei-oriental-sacred-place/lxecavdc/2-03.%20Great%20Fairy%20Wars%20~%20Fairy%20Wars.mp3"
@@ -205,7 +205,7 @@
         },
         {
             "name": "OSP: Staking Your Life on a Prank",
-            "requires": "|Sunny Milk| AND |Star Sapphire| AND |Luna Child|",
+            "requires": "|Sunny Milk| AND |Luna Child| AND |Star Sapphire|",
             "region": "Oriental Sacred Place CD3",
             "original_name": "いたずらに命をかけて",
             "url": "https://nu.vgmtreasurechest.com/soundtracks/touhou-sangetsusei-oriental-sacred-place/qoxuigfg/3-02.%20Staking%20Your%20Life%20on%20a%20Prank.mp3"
