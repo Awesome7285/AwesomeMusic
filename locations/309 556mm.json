@@ -1,0 +1,182 @@
+{
+    "locations": [
+        {"requires": "", "name": "passion -Dancing Battle Girls-: Blood Monday", "region": "passion -Dancing Battle Girls-", "url": "https://nu.vgmtreasurechest.com/soundtracks/passion-dancing-battle-girls-2011/pnvmaouf/01.%20Blood%20Monday.mp3"},
+        {"requires": "|Remilia Scarlet|", "name": "passion -Dancing Battle Girls-: 無重力rain", "region": "passion -Dancing Battle Girls-", "url": "https://nu.vgmtreasurechest.com/soundtracks/passion-dancing-battle-girls-2011/uieyfddh/02.%20%E7%84%A1%E9%87%8D%E5%8A%9Brain.mp3"},
+        {"requires": "|Flandre Scarlet|", "name": "passion -Dancing Battle Girls-: 空想少女", "region": "passion -Dancing Battle Girls-", "url": "https://nu.vgmtreasurechest.com/soundtracks/passion-dancing-battle-girls-2011/bkvanmyh/03.%20%E7%A9%BA%E6%83%B3%E5%B0%91%E5%A5%B3.mp3"},
+        {"requires": "|Sanae Kochiya|", "name": "passion -Dancing Battle Girls-: 椿音", "region": "passion -Dancing Battle Girls-", "url": "https://nu.vgmtreasurechest.com/soundtracks/passion-dancing-battle-girls-2011/qgkgzcrb/04.%20%E6%A4%BF%E9%9F%B3.mp3"},
+        {"requires": "|Patchouli Knowledge|", "name": "passion -Dancing Battle Girls-: Out of sight", "region": "passion -Dancing Battle Girls-", "url": "https://nu.vgmtreasurechest.com/soundtracks/passion-dancing-battle-girls-2011/ikavddie/05.%20Out%20of%20sight.mp3"},
+        {"requires": "|Koishi Komeiji|", "name": "passion -Dancing Battle Girls-: MIRROR", "region": "passion -Dancing Battle Girls-", "url": "https://nu.vgmtreasurechest.com/soundtracks/passion-dancing-battle-girls-2011/xaldgyxt/06.%20MIRROR.mp3"},
+        {"requires": "|Satori Komeiji|", "name": "passion -Dancing Battle Girls-: abyss", "region": "passion -Dancing Battle Girls-", "url": "https://nu.vgmtreasurechest.com/soundtracks/passion-dancing-battle-girls-2011/yoyagefn/07.%20abyss.mp3"},
+        {"requires": "|Chen|", "name": "passion -Dancing Battle Girls-: 淡明影炎", "region": "passion -Dancing Battle Girls-", "url": "https://nu.vgmtreasurechest.com/soundtracks/passion-dancing-battle-girls-2011/yfczntfs/08.%20%E6%B7%A1%E6%98%8E%E5%BD%B1%E7%82%8E.mp3"},
+        {"requires": "|Suwako Moriya|", "name": "passion -Dancing Battle Girls-: 影踏みmelody", "region": "passion -Dancing Battle Girls-", "url": "https://nu.vgmtreasurechest.com/soundtracks/passion-dancing-battle-girls-2011/axkkvwvn/09.%20%E5%BD%B1%E8%B8%8F%E3%81%BFmelody.mp3"},
+        {"requires": "|Eirin Yagokoro|", "name": "moment -passing pleasures girls-: Cosmos Routine", "region": "moment -passing pleasures girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/moment-passing-pleasures-girls-2011/obrfydum/01.%20Cosmos%20Routine.mp3"},
+        {"requires": "|Yuyuko Saigyouji|", "name": "moment -passing pleasures girls-: 桜ノ華", "region": "moment -passing pleasures girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/moment-passing-pleasures-girls-2011/dhzbhhpc/02.%20%E6%A1%9C%E3%83%8E%E8%8F%AF.mp3"},
+        {"requires": "", "name": "moment -passing pleasures girls-: temporary white", "region": "moment -passing pleasures girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/moment-passing-pleasures-girls-2011/tnfphrml/03.%20temporary%20white.mp3"},
+        {"requires": "|Yukari Yakumo|", "name": "moment -passing pleasures girls-: Second Impression", "region": "moment -passing pleasures girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/moment-passing-pleasures-girls-2011/raclznru/04.%20Second%20Impression.mp3"},
+        {"requires": "|Alice Margatroid|", "name": "moment -passing pleasures girls-: 撫子", "region": "moment -passing pleasures girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/moment-passing-pleasures-girls-2011/aqfdzoug/05.%20%E6%92%AB%E5%AD%90.mp3"},
+        {"requires": "|Marisa Kirisame|", "name": "moment -passing pleasures girls-: 恋弾メテオラ", "region": "moment -passing pleasures girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/moment-passing-pleasures-girls-2011/xvkprrio/06.%20%E6%81%8B%E5%BC%BE%E3%83%A1%E3%83%86%E3%82%AA%E3%83%A9.mp3"},
+        {"requires": "|Reimu Hakurei|", "name": "moment -passing pleasures girls-: Good-bye Dream", "region": "moment -passing pleasures girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/moment-passing-pleasures-girls-2011/wohstoob/07.%20Good-bye%20Dream.mp3"},
+        {"requires": "|Kaguya Houraisan|", "name": "desire - sweetly love girls -: さよならメランコリック", "region": "desire - sweetly love girls -", "url": "https://vgmtreasurechest.com/soundtracks/desire-sweetly-love-girls-2012/ehwnzkbd/01.%20%E3%81%95%E3%82%88%E3%81%AA%E3%82%89%E3%83%A1%E3%83%A9%E3%83%B3%E3%82%B3%E3%83%AA%E3%83%83%E3%82%AF.mp3"},
+        {"requires": "", "name": "desire - sweetly love girls -: Solitude World", "region": "desire - sweetly love girls -", "url": "https://vgmtreasurechest.com/soundtracks/desire-sweetly-love-girls-2012/jophqlep/02.%20Solitude%20World.mp3"},
+        {"requires": "", "name": "desire - sweetly love girls -: Enigmatic EQ", "region": "desire - sweetly love girls -", "url": "https://vgmtreasurechest.com/soundtracks/desire-sweetly-love-girls-2012/lkqaethc/03.%20Enigmatic%20EQ.mp3"},
+        {"requires": "|Reisen Udongein Inaba|", "name": "desire - sweetly love girls -: 恋想Natural", "region": "desire - sweetly love girls -", "url": "https://vgmtreasurechest.com/soundtracks/desire-sweetly-love-girls-2012/shhmqsqa/04.%20%E6%81%8B%E6%83%B3Natural.mp3"},
+        {"requires": "|Cirno|", "name": "desire - sweetly love girls -: Snow Flurry", "region": "desire - sweetly love girls -", "url": "https://vgmtreasurechest.com/soundtracks/desire-sweetly-love-girls-2012/hivehadq/05.%20Snow%20Flurry.mp3"},
+        {"requires": "|Sakuya Izayoi|", "name": "desire - sweetly love girls -: Sub Refrain", "region": "desire - sweetly love girls -", "url": "https://vgmtreasurechest.com/soundtracks/desire-sweetly-love-girls-2012/tykgbnkk/06.%20Sub%20Refrain.mp3"},
+        {"requires": "|Byakuren Hijiri|", "name": "desire - sweetly love girls -: 届かない場所", "region": "desire - sweetly love girls -", "url": "https://vgmtreasurechest.com/soundtracks/desire-sweetly-love-girls-2012/vzmihmks/07.%20%E5%B1%8A%E3%81%8B%E3%81%AA%E3%81%84%E5%A0%B4%E6%89%80.mp3"},
+        {"requires": "|Mononobe no Futo|", "name": "precious -singing beautiful girls-: preside over", "region": "precious -singing beautiful girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/precious-singing-beautiful-girls-2012/vznpnszt/01.%20preside%20over.mp3"},
+        {"requires": "|Yoshika Miyako|", "name": "precious -singing beautiful girls-: hide away", "region": "precious -singing beautiful girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/precious-singing-beautiful-girls-2012/vzjvdceo/02.%20hide%20away.mp3"},
+        {"requires": "|Letty Whiterock|", "name": "precious -singing beautiful girls-: W2C white white cristal", "region": "precious -singing beautiful girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/precious-singing-beautiful-girls-2012/gpgmppgk/03.%20W2C%20white%20white%20cristal.mp3"},
+        {"requires": "", "name": "precious -singing beautiful girls-: Sepia Memory", "region": "precious -singing beautiful girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/precious-singing-beautiful-girls-2012/fybjtsfy/04.%20Sepia%20Memory.mp3"},
+        {"requires": "", "name": "precious -singing beautiful girls-: whodunit", "region": "precious -singing beautiful girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/precious-singing-beautiful-girls-2012/dwxvnaov/05.%20whodunit.mp3"},
+        {"requires": "|Nue Houjuu|", "name": "precious -singing beautiful girls-: CosmicOuter", "region": "precious -singing beautiful girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/precious-singing-beautiful-girls-2012/knmukusf/06.%20CosmicOuter.mp3"},
+        {"requires": "|Toyosatomimi no Miko|", "name": "precious -singing beautiful girls-: DeepDub", "region": "precious -singing beautiful girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/precious-singing-beautiful-girls-2012/ybkxfmsb/07.%20DeepDub.mp3"},
+        {"requires": "|Lunasa Prismriver| AND |Merlin Prismriver| AND |Lyrica Prismriver|", "name": "emotion -strong feeling girls-: Phamtom dinning tonight", "region": "emotion -strong feeling girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/emotion-strong-feeling-girls-2013/qlihkeqt/01.%20Phamtom%20dinning%20tonight.mp3"},
+        {"requires": "", "name": "emotion -strong feeling girls-: water,wind", "region": "emotion -strong feeling girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/emotion-strong-feeling-girls-2013/useultlz/02.%20water%2Cwind.mp3"},
+        {"requires": "|Keine Kamishirasawa|", "name": "emotion -strong feeling girls-: Starry Story", "region": "emotion -strong feeling girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/emotion-strong-feeling-girls-2013/qdwxzcnh/03.%20Starry%20Story.mp3"},
+        {"requires": "|Reimu Hakurei|", "name": "emotion -strong feeling girls-: realize my dream", "region": "emotion -strong feeling girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/emotion-strong-feeling-girls-2013/zyvgvifz/04.%20realize%20my%20dream.mp3"},
+        {"requires": "|Aya Shameimaru|", "name": "emotion -strong feeling girls-: SUPER SONIC", "region": "emotion -strong feeling girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/emotion-strong-feeling-girls-2013/isopkhcq/05.%20SUPER%20SONIC.mp3"},
+        {"requires": "|Aya Shameimaru|", "name": "emotion -strong feeling girls-: DOUBLE SHOOTER", "region": "emotion -strong feeling girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/emotion-strong-feeling-girls-2013/yvhzyufq/06.%20DOUBLE%20SHOOTER.mp3"},
+        {"requires": "", "name": "emotion -strong feeling girls-: 輪廻天声", "region": "emotion -strong feeling girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/emotion-strong-feeling-girls-2013/owsxlmdg/07.%20%E8%BC%AA%E5%BB%BB%E5%A4%A9%E5%A3%B0.mp3"},
+        {"requires": "", "name": "invincible -perfect beautiful girls-: spectre of love", "region": "invincible -perfect beautiful girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/invincible-perfect-beautiful-girls-2014/hvhywnao/01.%20spectre%20of%20love.mp3"},
+        {"requires": "|Nitori Kawashiro|", "name": "invincible -perfect beautiful girls-: water ripple", "region": "invincible -perfect beautiful girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/invincible-perfect-beautiful-girls-2014/udjlaxki/02.%20water%20ripple.mp3"},
+        {"requires": "", "name": "invincible -perfect beautiful girls-: Two of us", "region": "invincible -perfect beautiful girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/invincible-perfect-beautiful-girls-2014/jvarhjyp/03.%20Two%20of%20us.mp3"},
+        {"requires": "", "name": "invincible -perfect beautiful girls-: everlasting love", "region": "invincible -perfect beautiful girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/invincible-perfect-beautiful-girls-2014/fgpeegvj/04.%20everlasting%20love.mp3"},
+        {"requires": "", "name": "invincible -perfect beautiful girls-: wait for spring", "region": "invincible -perfect beautiful girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/invincible-perfect-beautiful-girls-2014/kwcxhsri/05.%20wait%20for%20spring.mp3"},
+        {"requires": "", "name": "invincible -perfect beautiful girls-: ADVENTURE WORLD", "region": "invincible -perfect beautiful girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/invincible-perfect-beautiful-girls-2014/mlshivar/06.%20ADVENTURE%20WORLD.mp3"},
+        {"requires": "|Ichirin Kumoi| AND |Unzan|", "name": "invincible -perfect beautiful girls-: You'll find the way", "region": "invincible -perfect beautiful girls-", "url": "https://jetta.vgmtreasurechest.com/soundtracks/invincible-perfect-beautiful-girls-2014/irioyxvh/07.%20You%27ll%20find%20the%20way.mp3"},
+        {"requires": "|Reimu Hakurei (PC-98)|", "name": "revolution -rising rebellion girls-: Dreamin of you", "region": "revolution -rising rebellion girls-", "url": "https://lambda.vgmtreasurechest.com/soundtracks/revolution-rising-rebellion-girls-2014/lxfiysuv/01.%20Dreamin%20of%20you.mp3"},
+        {"requires": "|Rumia|", "name": "revolution -rising rebellion girls-: Wishing in the Dark", "region": "revolution -rising rebellion girls-", "url": "https://lambda.vgmtreasurechest.com/soundtracks/revolution-rising-rebellion-girls-2014/scjmhahk/02.%20Wishing%20in%20the%20Dark.mp3"},
+        {"requires": "|Minoriko Aki|", "name": "revolution -rising rebellion girls-: Autumn Song", "region": "revolution -rising rebellion girls-", "url": "https://lambda.vgmtreasurechest.com/soundtracks/revolution-rising-rebellion-girls-2014/fsyrkcfu/03.%20Autumn%20Song.mp3"},
+        {"requires": "", "name": "revolution -rising rebellion girls-: サクラビト", "region": "revolution -rising rebellion girls-", "url": "https://lambda.vgmtreasurechest.com/soundtracks/revolution-rising-rebellion-girls-2014/ihkdlygk/04.%20%E3%82%B5%E3%82%AF%E3%83%A9%E3%83%93%E3%83%88.mp3"},
+        {"requires": "", "name": "revolution -rising rebellion girls-: 透明な恋情", "region": "revolution -rising rebellion girls-", "url": "https://lambda.vgmtreasurechest.com/soundtracks/revolution-rising-rebellion-girls-2014/ikcfvkrb/05.%20%E9%80%8F%E6%98%8E%E3%81%AA%E6%81%8B%E6%83%85.mp3"},
+        {"requires": "", "name": "revolution -rising rebellion girls-: ROLLING ROLLING", "region": "revolution -rising rebellion girls-", "url": "https://lambda.vgmtreasurechest.com/soundtracks/revolution-rising-rebellion-girls-2014/fzgiyrmk/06.%20ROLLING%20ROLLING.mp3"},
+        {"requires": "|Tenshi Hinanawi|", "name": "revolution -rising rebellion girls-: my own way", "region": "revolution -rising rebellion girls-", "url": "https://lambda.vgmtreasurechest.com/soundtracks/revolution-rising-rebellion-girls-2014/nltheaou/07.%20my%20own%20way.mp3"},
+        {"requires": "", "name": "justify -feeling liberation girls-: From the bottom of my heart", "region": "justify -feeling liberation girls-", "url": "https://nu.vgmtreasurechest.com/soundtracks/justify-feeling-liberation-girls-2015/aotbazvd/01.%20From%20the%20bottom%20of%20my%20heart.mp3"},
+        {"requires": "|Shinki|", "name": "justify -feeling liberation girls-: Goddess of devil's world", "region": "justify -feeling liberation girls-", "url": "https://nu.vgmtreasurechest.com/soundtracks/justify-feeling-liberation-girls-2015/ftayoakz/02.%20Goddess%20of%20devil%27s%20world.mp3"},
+        {"requires": "|Marisa Kirisame|", "name": "justify -feeling liberation girls-: SUPER STAR LIGHT!SUPER STAR NIGHT!", "region": "justify -feeling liberation girls-", "url": "https://nu.vgmtreasurechest.com/soundtracks/justify-feeling-liberation-girls-2015/pdwzirju/03.%20SUPER%20STAR%20LIGHT%21SUPER%20STAR%20NIGHT%21.mp3"},
+        {"requires": "|Mima|", "name": "justify -feeling liberation girls-: Crisis!", "region": "justify -feeling liberation girls-", "url": "https://nu.vgmtreasurechest.com/soundtracks/justify-feeling-liberation-girls-2015/wzirismh/04.%20Crisis%21.mp3"},
+        {"requires": "|Suika Ibuki|", "name": "justify -feeling liberation girls-: Everyday,Every Night", "region": "justify -feeling liberation girls-", "url": "https://nu.vgmtreasurechest.com/soundtracks/justify-feeling-liberation-girls-2015/zcnibhjv/05.%20Everyday%2CEvery%20Night.mp3"},
+        {"requires": "", "name": "justify -feeling liberation girls-: Forget-me-not", "region": "justify -feeling liberation girls-", "url": "https://nu.vgmtreasurechest.com/soundtracks/justify-feeling-liberation-girls-2015/dcdltkur/06.%20Forget-me-not.mp3"},
+        {"requires": "", "name": "justify -feeling liberation girls-: before one knows", "region": "justify -feeling liberation girls-", "url": "https://nu.vgmtreasurechest.com/soundtracks/justify-feeling-liberation-girls-2015/cmdgvhco/07.%20before%20one%20knows.mp3"},
+        {"requires": "|Flandre Scarlet|", "name": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki: Unknown!Unknown!", "region": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki", "url": "https://nu.vgmtreasurechest.com/soundtracks/hi-speed-toho-euro-feat.-sakuya-kurosaki-2015/zzvfrqgg/01.%20Unknown%21Unknown%21.mp3"},
+        {"requires": "", "name": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki: DE DE DESIRE!", "region": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki", "url": "https://nu.vgmtreasurechest.com/soundtracks/hi-speed-toho-euro-feat.-sakuya-kurosaki-2015/mtetfvnd/02.%20DE%20DE%20DESIRE%21.mp3"},
+        {"requires": "|Hina Kagiyama|", "name": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki: COUNT -0", "region": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki", "url": "https://nu.vgmtreasurechest.com/soundtracks/hi-speed-toho-euro-feat.-sakuya-kurosaki-2015/bypbnjil/03.%20COUNT%20-0.mp3"},
+        {"requires": "", "name": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki: spectre of love", "region": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki", "url": "https://nu.vgmtreasurechest.com/soundtracks/hi-speed-toho-euro-feat.-sakuya-kurosaki-2015/jjvcyjzu/04.%20spectre%20of%20love.mp3"},
+        {"requires": "|Shinki|", "name": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki: Goddess of devil's world (EUROBEAT Remix)", "region": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki", "url": "https://nu.vgmtreasurechest.com/soundtracks/hi-speed-toho-euro-feat.-sakuya-kurosaki-2015/demwycqy/05.%20Goddess%20of%20devil%27s%20world%20%28EUROBEAT%20Remix%29.mp3"},
+        {"requires": "|Reimu Hakurei (PC-98)|", "name": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki: Dreamin of you", "region": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki", "url": "https://nu.vgmtreasurechest.com/soundtracks/hi-speed-toho-euro-feat.-sakuya-kurosaki-2015/twefnxbq/06.%20Dreamin%20of%20you.mp3"},
+        {"requires": "", "name": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki: whodunit (EUROBEAT Remix)", "region": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki", "url": "https://nu.vgmtreasurechest.com/soundtracks/hi-speed-toho-euro-feat.-sakuya-kurosaki-2015/xoecbzsp/07.%20whodunit%20%28EUROBEAT%20Remix%29.mp3"},
+        {"requires": "|Remilia Scarlet|", "name": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki ver.2.0: FIRE!", "region": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki ver.2.0", "url": "https://vgmtreasurechest.com/soundtracks/hi-speed-toho-euro-feat.-sakuya-kurosaki-ver.2.0-2016/oujkwefo/01.%20FIRE%21.mp3"},
+        {"requires": "|Byakuren Hijiri|", "name": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki ver.2.0: LOVE IS LOVE!", "region": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki ver.2.0", "url": "https://vgmtreasurechest.com/soundtracks/hi-speed-toho-euro-feat.-sakuya-kurosaki-ver.2.0-2016/cvycsilh/02.%20LOVE%20IS%20LOVE%21.mp3"},
+        {"requires": "|Yuyuko Saigyouji|", "name": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki ver.2.0: KISS&HEAVEN!KISS&HELL!", "region": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki ver.2.0", "url": "https://vgmtreasurechest.com/soundtracks/hi-speed-toho-euro-feat.-sakuya-kurosaki-ver.2.0-2016/dvrwicly/03.%20KISS%26HEAVEN%21KISS%26HELL%21.mp3"},
+        {"requires": "", "name": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki ver.2.0: ADVENTURE WORLD (EUROBEAT Remix)", "region": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki ver.2.0", "url": "https://vgmtreasurechest.com/soundtracks/hi-speed-toho-euro-feat.-sakuya-kurosaki-ver.2.0-2016/jbdoizys/04.%20ADVENTURE%20WORLD%20%28EUROBEAT%20Remix%29.mp3"},
+        {"requires": "|Nue Houjuu|", "name": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki ver.2.0: HEIAN LUV GAME!", "region": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki ver.2.0", "url": "https://vgmtreasurechest.com/soundtracks/hi-speed-toho-euro-feat.-sakuya-kurosaki-ver.2.0-2016/topfjfws/05.%20HEIAN%20LUV%20GAME%21.mp3"},
+        {"requires": "", "name": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki ver.2.0: ROLLING ROLLING (EUROBEAT Remix)", "region": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki ver.2.0", "url": "https://vgmtreasurechest.com/soundtracks/hi-speed-toho-euro-feat.-sakuya-kurosaki-ver.2.0-2016/zvcbavel/06.%20ROLLING%20ROLLING%20%28EUROBEAT%20Remix%29.mp3"},
+        {"requires": "|Aya Shameimaru|", "name": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki ver.2.0: Follow Me, Set Me Free (EUROBEAT Remix)", "region": "Hi-Speed TOHO EURO feat. Sakuya Kurosaki ver.2.0", "url": "https://vgmtreasurechest.com/soundtracks/hi-speed-toho-euro-feat.-sakuya-kurosaki-ver.2.0-2016/opffnzhl/07.%20Follow%20Me%2C%20Set%20Me%20Free%20%28EUROBEAT%20Remix%29.mp3"},
+        {"requires": "|Koishi Komeiji|", "name": "Innocent Affection: innocent affection", "region": "Innocent Affection", "url": "https://lambda.vgmtreasurechest.com/soundtracks/innocent-affection-2016/dvqtvupo/01.%20innocent%20affection.mp3"},
+        {"requires": "", "name": "Innocent Affection: レトロホリックガール", "region": "Innocent Affection", "url": "https://lambda.vgmtreasurechest.com/soundtracks/innocent-affection-2016/brbinmzk/02.%20%E3%83%AC%E3%83%88%E3%83%AD%E3%83%9B%E3%83%AA%E3%83%83%E3%82%AF%E3%82%AC%E3%83%BC%E3%83%AB.mp3"},
+        {"requires": "|Marisa Kirisame|", "name": "Innocent Affection: Shining!", "region": "Innocent Affection", "url": "https://lambda.vgmtreasurechest.com/soundtracks/innocent-affection-2016/cfuiiqdw/03.%20Shining%21.mp3"},
+        {"requires": "", "name": "Innocent Affection: Thank you for", "region": "Innocent Affection", "url": "https://lambda.vgmtreasurechest.com/soundtracks/innocent-affection-2016/vmbutkur/04.%20Thank%20you%20for.mp3"},
+        {"requires": "|Eiki Shiki, Yamaxanadu|", "name": "Innocent Affection: Love of fate", "region": "Innocent Affection", "url": "https://lambda.vgmtreasurechest.com/soundtracks/innocent-affection-2016/aescjldh/05.%20Love%20of%20fate.mp3"},
+        {"requires": "|Shinki|", "name": "Innocent Affection: none", "region": "Innocent Affection", "url": "https://lambda.vgmtreasurechest.com/soundtracks/innocent-affection-2016/cnknicon/06.%20none.mp3"},
+        {"requires": "|Seiga Kaku|", "name": "Innocent Affection: BLUE ROSE", "region": "Innocent Affection", "url": "https://lambda.vgmtreasurechest.com/soundtracks/innocent-affection-2016/vohvfogn/07.%20BLUE%20ROSE.mp3"},
+        {"requires": "|Yukari Yakumo|", "name": "Something for you: NecRo", "region": "Something for you", "url": "https://lambda.vgmtreasurechest.com/soundtracks/something-for-you-2017/mmzmkqwn/01.%20NecRo.mp3"},
+        {"requires": "|Shinki|", "name": "Something for you: Dreaming Now!", "region": "Something for you", "url": "https://lambda.vgmtreasurechest.com/soundtracks/something-for-you-2017/zirkbzvd/02.%20Dreaming%20Now%21.mp3"},
+        {"requires": "|Fujiwara no Mokou|", "name": "Something for you: I feel something for you", "region": "Something for you", "url": "https://lambda.vgmtreasurechest.com/soundtracks/something-for-you-2017/hzzafyag/03.%20I%20feel%20something%20for%20you.mp3"},
+        {"requires": "|Marisa Kirisame (PC-98)|", "name": "Something for you: R360", "region": "Something for you", "url": "https://lambda.vgmtreasurechest.com/soundtracks/something-for-you-2017/hspyvjjt/04.%20R360.mp3"},
+        {"requires": "", "name": "Something for you: distant memory", "region": "Something for you", "url": "https://lambda.vgmtreasurechest.com/soundtracks/something-for-you-2017/rcnhwnxy/05.%20distant%20memory.mp3"},
+        {"requires": "|Patchouli Knowledge|", "name": "Something for you: MYSELF", "region": "Something for you", "url": "https://lambda.vgmtreasurechest.com/soundtracks/something-for-you-2017/bjtrbikb/06.%20MYSELF.mp3"},
+        {"requires": "|Marisa Kirisame|", "name": "Something for you: 君は僕の、僕は君の(EUROBEAT Remix)", "region": "Something for you", "url": "https://lambda.vgmtreasurechest.com/soundtracks/something-for-you-2017/cgbnkktr/07.%20%E5%90%9B%E3%81%AF%E5%83%95%E3%81%AE%E3%80%81%E5%83%95%E3%81%AF%E5%90%9B%E3%81%AE%28EUROBEAT%20Remix%29.mp3"},
+        {"requires": "|Eirin Yagokoro|", "name": "Hi-Speed TOHO EURO Max: Cosmos Routine(EUROBEAT Remix)", "region": "Hi-Speed TOHO EURO Max", "url": "https://jetta.vgmtreasurechest.com/soundtracks/hi-speed-toho-euro-max-2018/kshgmpnu/01.%20Cosmos%20Routine%28EUROBEAT%20Remix%29.mp3"},
+        {"requires": "|Yuyuko Saigyouji|", "name": "Hi-Speed TOHO EURO Max: 夢想メモリエル(EUROBEAT Remix)", "region": "Hi-Speed TOHO EURO Max", "url": "https://jetta.vgmtreasurechest.com/soundtracks/hi-speed-toho-euro-max-2018/ijwgqjyo/02.%20%E5%A4%A2%E6%83%B3%E3%83%A1%E3%83%A2%E3%83%AA%E3%82%A8%E3%83%AB%28EUROBEAT%20Remix%29.mp3"},
+        {"requires": "|Yukari Yakumo|", "name": "Hi-Speed TOHO EURO Max: 蒼と赤", "region": "Hi-Speed TOHO EURO Max", "url": "https://jetta.vgmtreasurechest.com/soundtracks/hi-speed-toho-euro-max-2018/zezlhcqx/03.%20%E8%92%BC%E3%81%A8%E8%B5%A4.mp3"},
+        {"requires": "|Aya Shameimaru|", "name": "Hi-Speed TOHO EURO Max: SUPER SONIC(EUROBEAT Remix)", "region": "Hi-Speed TOHO EURO Max", "url": "https://jetta.vgmtreasurechest.com/soundtracks/hi-speed-toho-euro-max-2018/oedfrsmh/04.%20SUPER%20SONIC%28EUROBEAT%20Remix%29.mp3"},
+        {"requires": "|Marisa Kirisame|", "name": "Hi-Speed TOHO EURO Max: 君は僕の、僕は君の(EUROBEAT Remix)", "region": "Hi-Speed TOHO EURO Max", "url": "https://jetta.vgmtreasurechest.com/soundtracks/hi-speed-toho-euro-max-2018/zzadojgd/05.%20%E5%90%9B%E3%81%AF%E5%83%95%E3%81%AE%E3%80%81%E5%83%95%E3%81%AF%E5%90%9B%E3%81%AE%28EUROBEAT%20Remix%29.mp3"},
+        {"requires": "|Sanae Kochiya|", "name": "Hi-Speed TOHO EURO Max: ハートレイト", "region": "Hi-Speed TOHO EURO Max", "url": "https://jetta.vgmtreasurechest.com/soundtracks/hi-speed-toho-euro-max-2018/zmmxcups/06.%20%E3%83%8F%E3%83%BC%E3%83%88%E3%83%AC%E3%82%A4%E3%83%88.mp3"},
+        {"requires": "|Yukari Yakumo|", "name": "Hi-Speed TOHO EURO Max: Orpheus(EUROBEAT Remix)", "region": "Hi-Speed TOHO EURO Max", "url": "https://jetta.vgmtreasurechest.com/soundtracks/hi-speed-toho-euro-max-2018/rhljnkla/07.%20Orpheus%28EUROBEAT%20Remix%29.mp3"},
+        {"requires": "|Reisen Udongein Inaba|", "name": "Ultimate vs. Supreme: Addicted Moon [Tomoya Remix]", "region": "Ultimate vs. Supreme", "url": "https://nu.vgmtreasurechest.com/soundtracks/ultimate-vs.-supreme-2018/uolnibil/01.%20Addicted%20Moon%20%5BTomoya%20Remix%5D%20%20-%20%20%E5%8E%9F%E6%9B%B2%EF%BC%9A%E7%8B%82%E6%B0%97%E3%81%AE%E7%9E%B3%EF%BD%9Einvisible%20Full%20Moon.mp3"},
+        {"requires": "|Fujiwara no Mokou|", "name": "Ultimate vs. Supreme: I Feel Something For You [Tracy Remix]", "region": "Ultimate vs. Supreme", "url": "https://nu.vgmtreasurechest.com/soundtracks/ultimate-vs.-supreme-2018/hahkbdng/02.%20I%20Feel%20Something%20For%20You%20%5BTracy%20Remix%5D%20%20-%20%20%E5%8E%9F%E6%9B%B2%EF%BC%9A%E6%9C%88%E3%81%BE%E3%81%A7%E5%B1%8A%E3%81%91%E3%80%81%E4%B8%8D%E6%AD%BB%E3%81%AE%E7%85%99.mp3"},
+        {"requires": "|Sakuya Izayoi|", "name": "Ultimate vs. Supreme: Zip it [Tomoya Remix]", "region": "Ultimate vs. Supreme", "url": "https://nu.vgmtreasurechest.com/soundtracks/ultimate-vs.-supreme-2018/pgmomrwi/03.%20Zip%20it%20%5BTomoya%20Remix%5D%20%20-%20%20%E5%8E%9F%E6%9B%B2%EF%BC%9A%E6%9C%88%E6%99%82%E8%A8%88%EF%BD%9E%E3%83%AB%E3%83%8A%E3%83%80%E3%82%A4%E3%82%A2%E3%83%AB.mp3"},
+        {"requires": "|Aya Shameimaru|", "name": "Ultimate vs. Supreme: SUPERSONIC [Tracy Remix]", "region": "Ultimate vs. Supreme", "url": "https://nu.vgmtreasurechest.com/soundtracks/ultimate-vs.-supreme-2018/zzzwlrbf/04.%20SUPERSONIC%20%5BTracy%20Remix%5D%20%20-%20%20%E5%8E%9F%E6%9B%B2%EF%BC%9A%E9%A2%A8%E7%A5%9E%E5%B0%91%E5%A5%B3.mp3"},
+        {"requires": "|Yukari Yakumo|", "name": "Ultimate vs. Supreme: Endless Night [Tomoya Remix]", "region": "Ultimate vs. Supreme", "url": "https://nu.vgmtreasurechest.com/soundtracks/ultimate-vs.-supreme-2018/zexcretg/05.%20Endless%20Night%20%5BTomoya%20Remix%5D%20%20-%20%20%E5%8E%9F%E6%9B%B2%EF%BC%9A%E3%83%8D%E3%82%AF%E3%83%AD%E3%83%95%E3%82%A1%E3%83%B3%E3%82%BF%E3%82%B8%E3%82%A2.mp3"},
+        {"requires": "|Flandre Scarlet|", "name": "Ultimate vs. Supreme: 空想少女 [Tracy Remix]", "region": "Ultimate vs. Supreme", "url": "https://nu.vgmtreasurechest.com/soundtracks/ultimate-vs.-supreme-2018/bonxbpue/06.%20%E7%A9%BA%E6%83%B3%E5%B0%91%E5%A5%B3%20%5BTracy%20Remix%5D%20%20-%20%20%E5%8E%9F%E6%9B%B2%EF%BC%9AU.N.%E3%82%AA%E3%83%BC%E3%82%A8%E3%83%B3%E3%81%AF%E5%BD%BC%E5%A5%B3%E3%81%AA%E3%81%AE%E3%81%8B%EF%BC%9F.mp3"},
+        {"requires": "|Yuyuko Saigyouji|", "name": "Ultimate vs. Supreme -Second Season-: Cinderella Story [Tomoya Remix]", "region": "Ultimate vs. Supreme -Second Season-", "url": "https://vgmtreasurechest.com/soundtracks/ultimate-vs.-supreme-second-season-2019/egucftdi/01.%20Cinderella%20Story%20%5BTomoya%20Remix%5D.mp3"},
+        {"requires": "|Yukari Yakumo|", "name": "Ultimate vs. Supreme -Second Season-: Second Impression [Tracy Remix]", "region": "Ultimate vs. Supreme -Second Season-", "url": "https://vgmtreasurechest.com/soundtracks/ultimate-vs.-supreme-second-season-2019/jtrbimjj/02.%20Second%20Impression%20%5BTracy%20Remix%5D.mp3"},
+        {"requires": "|Satori Komeiji|", "name": "Ultimate vs. Supreme -Second Season-: Disorderly Love [Tomoya Remix]", "region": "Ultimate vs. Supreme -Second Season-", "url": "https://vgmtreasurechest.com/soundtracks/ultimate-vs.-supreme-second-season-2019/tqxrsmhx/03.%20Disorderly%20Love%20%5BTomoya%20Remix%5D.mp3"},
+        {"requires": "|Ichirin Kumoi| AND |Unzan|", "name": "Ultimate vs. Supreme -Second Season-: You'll Find The Way [Tracy Remix]", "region": "Ultimate vs. Supreme -Second Season-", "url": "https://vgmtreasurechest.com/soundtracks/ultimate-vs.-supreme-second-season-2019/tzsosuww/04.%20You%27ll%20Find%20The%20Way%20%5BTracy%20Remix%5D.mp3"},
+        {"requires": "|Tenshi Hinanawi|", "name": "Ultimate vs. Supreme -Second Season-: Night Skywalker [Tomoya Remix]", "region": "Ultimate vs. Supreme -Second Season-", "url": "https://vgmtreasurechest.com/soundtracks/ultimate-vs.-supreme-second-season-2019/vofmrxms/05.%20Night%20Skywalker%20%5BTomoya%20Remix%5D.mp3"},
+        {"requires": "|Suwako Moriya|", "name": "Ultimate vs. Supreme -Second Season-: 影踏みMelody [Tracy Remix]", "region": "Ultimate vs. Supreme -Second Season-", "url": "https://vgmtreasurechest.com/soundtracks/ultimate-vs.-supreme-second-season-2019/dpnukpud/06.%20%E5%BD%B1%E8%B8%8F%E3%81%BFMelody%20%5BTracy%20Remix%5D.mp3"}
+    ],
+    "items": {
+        "Album": {
+            "passion -Dancing Battle Girls-": {
+                "url": "https://nu.vgmtreasurechest.com/soundtracks/passion-dancing-battle-girls-2011/thumbs/00%20Front.jpg"
+            },
+            "moment -passing pleasures girls-": {
+                "url": "https://jetta.vgmtreasurechest.com/soundtracks/moment-passing-pleasures-girls-2011/thumbs/00%20Front.jpg"
+            },
+            "desire - sweetly love girls -": {
+                "url": "https://jetta.vgmtreasurechest.com/soundtracks/desire-sweetly-love-girls-2012/thumbs/00%20Front.jpg"
+            },
+            "precious -singing beautiful girls-": {
+                "url": "https://jetta.vgmtreasurechest.com/soundtracks/precious-singing-beautiful-girls-2012/thumbs/00%20Front.jpg"
+            },
+            "556mm THE BEST Vol.01 -Dancing Girls Best-": {
+                "url": "https://jetta.vgmtreasurechest.com/soundtracks/556mm-the-best-vol.01-dancing-girls-best-2013/thumbs/00%20Booklet%20Front.jpg"
+            },
+            "emotion -strong feeling girls-": {
+                "url": "https://jetta.vgmtreasurechest.com/soundtracks/emotion-strong-feeling-girls-2013/thumbs/00%20Front.jpg"
+            },
+            "invincible -perfect beautiful girls-": {
+                "url": "https://jetta.vgmtreasurechest.com/soundtracks/invincible-perfect-beautiful-girls-2014/thumbs/00%20Front.jpg"
+            },
+            "revolution -rising rebellion girls-": {
+                "url": "https://lambda.vgmtreasurechest.com/soundtracks/revolution-rising-rebellion-girls-2014/thumbs/00%20Front.jpg"
+            },
+            "556mm THE BEST vol.02 -Dancing Girls Best-": {
+                "url": "https://lambda.vgmtreasurechest.com/soundtracks/556mm-the-best-vol.02-dancing-girls-best-2015/thumbs/00%20Front.jpg"
+            },
+            "556mm THE BEST Reverse": {
+                "url": "https://lambda.vgmtreasurechest.com/soundtracks/556mm-the-best-reverse-2015/thumbs/00%20Front.jpg"
+            },
+            "justify -feeling liberation girls-": {
+                "url": "https://nu.vgmtreasurechest.com/soundtracks/justify-feeling-liberation-girls-2015/thumbs/00%20Front.jpg"
+            },
+            "556mm nonstop megamix vol.02": {
+                "url": "https://nu.vgmtreasurechest.com/soundtracks/556mm-nonstop-megamix-vol.02-2016/thumbs/00%20Front.jpg"
+            },
+            "Innocent Affection": {
+                "url": "https://lambda.vgmtreasurechest.com/soundtracks/innocent-affection-2016/thumbs/00%20Front%20small.jpg"
+            },
+            "Something for you": {
+                "url": "https://lambda.vgmtreasurechest.com/soundtracks/something-for-you-2017/thumbs/00%20Front.jpg"
+            },
+            "Hi-Speed TOHO EURO Max": {
+                "url": "https://jetta.vgmtreasurechest.com/soundtracks/hi-speed-toho-euro-max-2018/thumbs/00%20Front.jpg"
+            },
+            "556mm nonstop megamix vol.03": {
+                "url": "https://jetta.vgmtreasurechest.com/soundtracks/556mm-nonstop-megamix-vol.03-2018/thumbs/00%20Front.jpg"
+            },
+            "Ultimate vs. Supreme": {
+                "url": "https://nu.vgmtreasurechest.com/soundtracks/ultimate-vs.-supreme-2018/thumbs/00%20Front.jpg"
+            },
+            "Ultimate vs. Supreme -Second Season-": {
+                "url": "https://jetta.vgmtreasurechest.com/soundtracks/ultimate-vs.-supreme-second-season-2019/thumbs/00%20Front.jpg"
+            },
+            "556mm nonstop megamix vol.1": {
+                "url": "https://lambda.vgmtreasurechest.com/soundtracks/556mm-nonstop-megamix-vol.1-2014/thumbs/00%20Front.jpg"
+            },
+            "Hi-Speed TOHO EURO feat. Sakuya Kurosaki": {
+                "url": "https://nu.vgmtreasurechest.com/soundtracks/hi-speed-toho-euro-feat.-sakuya-kurosaki-2015/thumbs/00%20Front%20digital.jpg"
+            },
+            "Hi-Speed TOHO EURO feat. Sakuya Kurosaki ver.2.0": {
+                "url": "https://jetta.vgmtreasurechest.com/soundtracks/hi-speed-toho-euro-feat.-sakuya-kurosaki-ver.2.0-2016/thumbs/00%20Front%20digital.jpg"
+            },
+            "HIGH TENSION ♂ TOHO": {
+                "url": "https://lambda.vgmtreasurechest.com/soundtracks/high-tension-toho-2017/thumbs/00%20Front.jpg"
+            },
+            "HIGH TENSION ♂ TOHO 2": {
+                "url": "https://nu.vgmtreasurechest.com/soundtracks/high-tension-♂-toho-2-2017/thumbs/00%20Front.jpg"
+            }
+        }
+    }
+}
